@@ -8,14 +8,7 @@ public class Main {
         List<Questao> questoes = criarQuestoes();
         int acertos = 0;
 
-        System.out.println("=================================");
-        System.out.println("   QUIZ - PROGRAMAÇÃO EM JAVA");
-        System.out.println("Aluno: Luis Renato Silva Fernandes");
-        System.out.println("Professor: Brenno Pimenta");
-        System.out.println("Curso: Engenharia de Software");
-        System.out.println("Turma: ESNB");
-        System.out.println("Faculdade: UNIFAN");
-        System.out.println("=================================");
+        Cabecalho.exibir();
         System.out.println("São " + questoes.size() + " questões. Responda com A, B, C, D ou E.");
         System.out.println();
 

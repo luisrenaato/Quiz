@@ -15,23 +15,24 @@ Sistema de perguntas e respostas desenvolvido em Java para a disciplina **Algori
 
 - **Aluno:** Luis Renato Silva Fernandes
 - **Professor:** Brenno Pimenta
-- **Curso:** Engenharia de Software
-- **Turma:** ESNB
 - **Faculdade:** UNIFAN
+- **Tema:** Programação em Java
 
 ## Estrutura do projeto
 
 ```text
 Quiz/
 |-- src/
+|   |-- Cabecalho.java
 |   |-- Main.java
 |   `-- Questao.java
 |-- .gitignore
+|-- executar.bat
 |-- Quiz.iml
 `-- README.md
 ```
 
-`Main.java` monta a lista de questões, conduz o quiz e calcula o resultado. `Questao.java` guarda os dados de cada pergunta, exibe as alternativas e valida a resposta.
+`Cabecalho.java` exibe os dados de identificação. `Main.java` usa essa classe, monta a lista de questões, conduz o quiz e calcula o resultado. `Questao.java` guarda os dados de cada pergunta, exibe as alternativas e valida a resposta.
 
 ## Como executar pelo terminal
 
