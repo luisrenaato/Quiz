@@ -43,7 +43,7 @@ javac -encoding UTF-8 -d out src/*.java
 java -cp out Main
 ```
 
-Também é possível abrir o projeto no IntelliJ IDEA e executar o método `main` de `src/Main.java`.
+Também é possível abrir o projeto no IntelliJ IDEA e executar o método `main` de `src/Main.java`. No Windows, a raiz do repositório também traz o arquivo `executar.bat`.
 
 ## Exemplo do resultado final
 
@@ -62,3 +62,22 @@ Obrigado por participar do Quiz!
 - Java
 - `ArrayList` e `List`
 - Console/Terminal
+
+## Como funciona
+
+1. O programa exibe o cabeçalho com aluno, professor, faculdade e tema.
+2. As 15 questões são apresentadas uma a uma, cada uma com alternativas de A a E.
+3. Respostas inválidas são rejeitadas e a pergunta é repetida até vir uma letra válida (maiúscula ou minúscula).
+4. Ao final, o programa mostra o total de acertos, o aproveitamento em porcentagem com duas casas decimais, uma mensagem conforme o desempenho e o agradecimento ao participante.
+
+## Conceitos praticados
+
+- Orientação a objetos: cada pergunta é um objeto da classe `Questao`, e a identificação fica isolada em `Cabecalho`.
+- Coleções: as questões são guardadas em uma `ArrayList` declarada pela interface `List`.
+- Entrada e validação no console, laços de repetição e cálculo de porcentagem formatada.
+
+## Autor
+
+**Luis Renato Silva Fernandes** — Engenharia de Software, UNIFAN.
+
+Projeto acadêmico desenvolvido para a disciplina de Algoritmos e Linguagem de Programação II.
