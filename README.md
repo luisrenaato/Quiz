@@ -40,7 +40,7 @@ Com o JDK instalado, abra o terminal na pasta do projeto e execute:
 
 ```powershell
 javac -encoding UTF-8 -d out src/*.java
-java -cp out Main
+java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp out Main
 ```
 
 Também é possível abrir o projeto no IntelliJ IDEA e executar o método `main` de `src/Main.java`. No Windows, a raiz do repositório também traz o arquivo `executar.bat`.
