@@ -91,3 +91,5 @@ Obrigado por participar do Quiz!
 - **Consigo trocar as perguntas?** Sim, editando a lista em `Main.criarQuestoes()` e recompilando. Não há arquivo externo de questões.
 - **O resultado fica salvo?** Não. Acertos e aproveitamento aparecem só no console ao final; fechar o terminal apaga a partida.
 - **Funciona com leitor de tela?** É texto puro no console, sem cor nem desenho: um leitor de tela que lê o terminal consegue acompanhar pergunta, alternativas e retorno. Limite honesto: não foi testado com usuário de leitor de tela, e a experiência depende do terminal usado.
+- **Posso digitar com espaço antes da letra?** Pode. A leitura usa `Scanner.next()` em `Questao.leiaResposta()`, que ignora espaços e lê só a letra digitada.
+- **E se eu digitar duas letras juntas, tipo `AB`?** Conta como resposta inválida e o quiz pede de novo, porque a validação compara a entrada inteira com A, B, C, D ou E. Digite uma letra por vez e aperte Enter.
