@@ -96,3 +96,5 @@ Obrigado por participar do Quiz!
 - **Posso pular uma questão ou voltar pra anterior?** Não. O laço em `Main.main()` anda questão a questão, na ordem, e `Questao.leiaResposta()` só libera a próxima depois de uma letra válida de A a E — não há comando de pular, voltar ou trocar uma resposta já dada.
 - **E se eu fechar o terminal no meio?** A partida se perde: nada é salvo durante o quiz, então rodar de novo começa da questão 1, com os acertos zerados.
 - **Consigo saber em que questão estou?** Sim. No começo o quiz anuncia quantas questões são, e antes de cada pergunta mostra "Questão N de 15" (`Main.main()`), então dá para acompanhar o progresso sem contar nos dedos.
+- **Quanto vale cada questão?** Todas valem o mesmo: o aproveitamento é `acertos × 100 ÷ total de questões` (`Main.main()`), então com 15 questões cada acerto soma cerca de 6,67 pontos percentuais. Não há questão com peso maior nem desconto por erro.
+- **Posso passar algum parâmetro ao executar?** Não faz efeito: `main` ignora os argumentos da linha de comando e sempre roda as mesmas 15 questões, na mesma ordem.
