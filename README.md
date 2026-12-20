@@ -61,3 +61,24 @@ Obrigado por participar do Quiz!
 - Java
 - `ArrayList` e `List`
 - Console/Terminal
+
+## Roteiro de apresentação (1 minuto)
+
+1. **Problema:** revisar conceitos básicos de Java de um jeito rápido, sem interface gráfica.
+2. **Cena:** o console mostra a identificação, depois as 15 questões uma a uma, cada uma com alternativas de A a E.
+3. **Leitura:** cada resposta recebe retorno na hora — certa, ou errada com a letra correta — e o fim mostra acertos, aproveitamento e uma mensagem pelo desempenho.
+4. **Limite honesto:** as perguntas vivem no código e vêm sempre na mesma ordem; é um exercício de disciplina, não uma plataforma de provas.
+
+## Como funciona por dentro
+
+- `Main.criarQuestoes()` monta as 15 questões com um método auxiliar `nova(...)`, que preenche pergunta, alternativas e gabarito sem repetir código 15 vezes.
+- `Questao.leiaResposta()` só aceita A, B, C, D ou E (maiúscula ou minúscula); qualquer outra entrada mostra "Resposta inválida!" e pede de novo, sem avançar a questão.
+- `Questao.isCorreta()` compara sem diferenciar maiúsculas e já avisa na hora se acertou ou qual era a letra certa.
+- A mensagem final muda pela faixa de aproveitamento: 100% (gabaritou), 70% ou mais (boa base), 50% ou mais (na média) e abaixo disso (revisar mais) — conferido em `Main.mensagemFinal()`.
+- A porcentagem é formatada em pt-BR com duas casas decimais, por isso o resultado sai como `100,00%`, com vírgula.
+
+## Limites conhecidos
+
+- Ordem fixa das questões: não embaralha perguntas nem alternativas.
+- Sem cronômetro, sem salvar resultado e sem banco de questões externo — trocar uma pergunta é editar `Main.java` e recompilar.
+- Roda só no console; não há interface gráfica nem versão web.
