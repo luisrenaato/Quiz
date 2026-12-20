@@ -82,3 +82,11 @@ Obrigado por participar do Quiz!
 - Ordem fixa das questões: não embaralha perguntas nem alternativas.
 - Sem cronômetro, sem salvar resultado e sem banco de questões externo — trocar uma pergunta é editar `Main.java` e recompilar.
 - Roda só no console; não há interface gráfica nem versão web.
+
+## Perguntas frequentes
+
+- **Preciso instalar alguma coisa?** Só o JDK. Não há biblioteca externa: é Java puro, compilando `src/*.java` e rodando a classe `Main`.
+- **Posso responder com letra minúscula?** Pode. A validação aceita maiúsculas e minúsculas de A a E.
+- **E se eu digitar outra letra ou um número?** O quiz mostra "Resposta inválida!" e pede a resposta de novo, sem avançar a questão e sem contar erro.
+- **Consigo trocar as perguntas?** Sim, editando a lista em `Main.criarQuestoes()` e recompilando. Não há arquivo externo de questões.
+- **O resultado fica salvo?** Não. Acertos e aproveitamento aparecem só no console ao final; fechar o terminal apaga a partida.
