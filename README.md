@@ -95,3 +95,4 @@ Obrigado por participar do Quiz!
 - **E se eu digitar duas letras juntas, tipo `AB`?** Conta como resposta inválida e o quiz pede de novo, porque a validação compara a entrada inteira com A, B, C, D ou E. Digite uma letra por vez e aperte Enter.
 - **Posso pular uma questão ou voltar pra anterior?** Não. O laço em `Main.main()` anda questão a questão, na ordem, e `Questao.leiaResposta()` só libera a próxima depois de uma letra válida de A a E — não há comando de pular, voltar ou trocar uma resposta já dada.
 - **E se eu fechar o terminal no meio?** A partida se perde: nada é salvo durante o quiz, então rodar de novo começa da questão 1, com os acertos zerados.
+- **Consigo saber em que questão estou?** Sim. No começo o quiz anuncia quantas questões são, e antes de cada pergunta mostra "Questão N de 15" (`Main.main()`), então dá para acompanhar o progresso sem contar nos dedos.
