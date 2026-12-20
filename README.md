@@ -90,3 +90,4 @@ Obrigado por participar do Quiz!
 - **E se eu digitar outra letra ou um número?** O quiz mostra "Resposta inválida!" e pede a resposta de novo, sem avançar a questão e sem contar erro.
 - **Consigo trocar as perguntas?** Sim, editando a lista em `Main.criarQuestoes()` e recompilando. Não há arquivo externo de questões.
 - **O resultado fica salvo?** Não. Acertos e aproveitamento aparecem só no console ao final; fechar o terminal apaga a partida.
+- **Funciona com leitor de tela?** É texto puro no console, sem cor nem desenho: um leitor de tela que lê o terminal consegue acompanhar pergunta, alternativas e retorno. Limite honesto: não foi testado com usuário de leitor de tela, e a experiência depende do terminal usado.
